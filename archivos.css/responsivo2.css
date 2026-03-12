@@ -1,0 +1,115 @@
+
+@media (max-width: 600px) {
+  main {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .contenido, .imagen, .productos {
+    width: 100%;
+    margin-bottom: 20px;
+  }
+
+  .imagen img {
+    width: 100%;
+  }
+
+  .productos .GOF, .productos .MK, .productos .NFS {
+    margin-bottom: 15px;
+  }
+
+  .videos {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+  }
+
+  video {
+    width: 100%;
+    margin-left: 0;
+  }
+}
+@media (min-width: 600px) {
+  main {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .contenido, .imagen, .productos {
+    width: 90%;
+    margin-bottom: 20px;
+  }
+
+  .videos {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+  }
+
+  video {
+    width: 100%;
+    margin-left: 0;
+  }
+}
+@media (min-width: 768px) {
+  main {
+    flex-direction: row;
+    flex-wrap: wrap;
+    justify-content: space-between;
+  }
+
+  .contenido, .imagen, .productos {
+    width: 48%;
+    margin-bottom: 20px;
+  }
+
+  .videos {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    flex-wrap: wrap;
+  }
+
+  video {
+    width: 48%;
+    margin-left: 0;
+  }
+}
+@media (min-width: 992px) {
+  main {
+    flex-direction: row;
+    justify-content: space-between;
+  }
+
+  .contenido, .imagen, .productos {
+    width: 32%;
+  }
+
+  .videos {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+  }
+
+  video {
+    width: 48%;
+  }
+}
+
+@media (min-width: 1200px) {
+  main {
+    margin: 0 auto;
+  }
+
+  .contenido, .imagen, .productos {
+    width: 32%;
+  }
+
+  .videos {
+    gap: 20px;
+  }
+
+  video {
+    width: 48%;
+  }
+}
